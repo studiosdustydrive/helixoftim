@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helix of Time</title>
+<meta name="description" content="A dark pixel-art puzzle platformer for Android. Cut time with your dagger and send your own past deaths ahead of you.">
+<meta property="og:title" content="Helix of Time">
+<meta property="og:description" content="Cut time. Let the dead run. A dark puzzle platformer for Android.">
+<meta property="og:image" content="https://studiosdustydrive.github.io/helixoftime/assets/share.png">
+<meta property="og:url" content="https://studiosdustydrive.github.io/helixoftime/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a20">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero" id="top">
+  <canvas id="scene" role="img" aria-label="A hooded figure with a red scarf and a dagger stands on a castle wall under a broken moon"></canvas>
+  <nav aria-label="Main"><a href="#dead">Your dead</a><a href="#worlds">Worlds</a><a href="#bosses">Bosses</a><a href="#privacy">Privacy</a></nav>
+  <div class="title">
+    <h1>Helix <span>of Time</span></h1>
+    <p>You wake in a cell. Your own bones are already there.</p>
+    <button id="cut" type="button">Cut time</button>
+    <p class="soon">Coming soon to Google Play for Android</p>
+  </div>
+</header>
+
+<main>
+<section class="band dead" id="dead">
+  <div class="in split">
+    <div>
+      <h2>Send your own death first</h2>
+      <p>Swing the dagger at empty air and time tears open. One of your past deaths climbs out and runs the way you face. That is all it knows.</p>
+      <p>It is also the only help you have.</p>
+    </div>
+    <img src="assets/puzzle.png" width="960" height="540" alt="A skeleton runs between two stone idols in a pit while the hero waits above" loading="lazy">
+  </div>
+  <dl class="in rules">
+    <div><dt>Spikes</dt><dd>It feels nothing. It runs straight across.</dd></div>
+    <div><dt>Doors</dt><dd>It holds the plate down while you slip through.</dd></div>
+    <div><dt>Arrows</dt><dd>It takes them for you.</dd></div>
+    <div><dt>Guards</dt><dd>It bites. They look at it, not at you.</dd></div>
+  </dl>
+</section>
+
+<section class="worlds" id="worlds">
+  <article class="band tower"><div class="in split">
+    <img src="assets/tower.png" width="960" height="540" alt="The hero takes a guard's soul in the Tower, with a broken moon behind" loading="lazy">
+    <div><h2>The Tower</h2><p>Swinging blades, archers, and walls that are only painted on. Come up behind a guard who has not seen you, and his soul is yours to use once.</p>
+    <blockquote>The bell rings every time I die. It has never been quiet.</blockquote></div>
+  </div></article>
+  <article class="band crypt"><div class="in split">
+    <div><h2>The Crypt</h2><p>Graves open under your feet. Stone presses fall. Some doors let only the dead pass, until you learn to step into your own skeleton.</p>
+    <blockquote>Every stone here has the same name. I can read it. It is mine.</blockquote></div>
+    <img src="assets/crypt.png" width="960" height="540" alt="The hero runs past a falling stone press carved with a skull" loading="lazy">
+  </div></article>
+</section>
+
+<section class="band bosses" id="bosses">
+  <div class="in">
+    <h2>Two bosses. Three phases each.</h2>
+    <div class="pair">
+      <figure><img src="assets/gaoler.png" width="960" height="540" alt="Axes swing above the Gaoler while the hero stands on a ledge" loading="lazy"><figcaption><h3>The Gaoler</h3><p>His armour turns your dagger. The axes over his head are another matter.</p></figcaption></figure>
+      <figure><img src="assets/gravedigger.png" width="960" height="540" alt="The Gravedigger bursts out of the floor beside the hero" loading="lazy"><figcaption><h3>The Gravedigger</h3><p>He dug every grave you ever lay in. Now he is under the floor, following your steps.</p></figcaption></figure>
+    </div>
+    <p class="facts">20 levels, two bosses, two secret levels and ten lost memories in each world. Five touch buttons. Plays offline.</p>
+  </div>
+</section>
+
+<section class="band privacy" id="privacy">
+  <div class="in split">
+    <div>
+      <h2>Privacy policy</h2>
+      <p>Helix of Time has no accounts and never asks for your name or contact details.</p>
+      <a class="btn" href="privacy/index.html">Read the full policy</a>
+    </div>
+    <ul>
+      <li><strong>Your progress</strong> is saved on your device. We cannot see it.</li>
+      <li><strong>Version 1.0</strong> has no ads, no purchases and no internet connection.</li>
+      <li><strong>Later versions</strong> may show ads from Google AdMob, which collects device and usage information, and may sell levels through Google Play. We never receive your card details.</li>
+      <li><strong>Questions:</strong> <a href="mailto:studiosdustydrive@gmail.com">studiosdustydrive@gmail.com</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="band"><div class="in">
+  <img src="assets/logo-horizontal-white.svg" alt="Dusty Drive Studio">
+  <p><a href="privacy/index.html">Privacy policy</a><a href="mailto:studiosdustydrive@gmail.com">Contact</a><a href="#top">Back to top</a></p>
+</div></footer>
+<script src="scene.js"></script>
+</body>
+</html>
